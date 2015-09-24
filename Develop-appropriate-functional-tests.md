@@ -10,3 +10,5 @@ Functional testing is the testing of how an application functions in relation to
 * System Testing
 * Regression Testing. 
 *System Integration Testing
+
+ [ONLINE] Available at: <http://searchsoftwarequality.techtarget.com/report/Six-functional-tests-to-ensure-software-quality>. [Accessed 24 September 2015].
